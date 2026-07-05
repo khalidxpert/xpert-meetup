@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.bak
+.env
+node_modules/
+build/
